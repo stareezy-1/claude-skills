@@ -1,0 +1,27 @@
+{
+  "name": "stareezy-ui",
+  "version": "1.0.0",
+  "description": "Skills for Claude to build UIs with Stareezy UI design system",
+  "skills": [
+    {
+      "name": "stareezy-tokens",
+      "file": "./skills/tokens.md",
+      "description": "Design token system, t.* accessor, color palette, spacing, typography, breakpoints"
+    },
+    {
+      "name": "stareezy-components",
+      "file": "./skills/components.md",
+      "description": "All 31+ components — props, types, composition, RSC requirements"
+    },
+    {
+      "name": "stareezy-themes",
+      "file": "./skills/themes.md",
+      "description": "5 built-in themes, createUi, custom themes, runtime switching"
+    },
+    {
+      "name": "stareezy-best-practices",
+      "file": "./skills/best-practices.md",
+      "description": "sx prop, responsive design, compiler, accessibility, performance"
+    }
+  ]
+}
